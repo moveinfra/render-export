@@ -22,7 +22,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "dependencies": {
-    "paas-export-core": "github:moveinfra/paas-export-core#v0.1.1"
+    "paas-export-core": "github:moveinfra/paas-export-core#v0.1.2"
   },
   "bin": {
     "render-export": "cli.mjs",
