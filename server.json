@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.moveinfra/render-export",
+  "title": "Render Export",
+  "description": "Read-only Render project inventory, docker-compose draft and Terraform with import blocks.",
+  "repository": {
+    "url": "https://github.com/moveinfra/render-export",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/moveinfra/render-export",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "render-export",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "RENDER_API_KEY",
+          "description": "Render API key (Account Settings > API Keys). Read-only use.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
