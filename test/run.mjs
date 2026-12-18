@@ -44,7 +44,7 @@ try {
   assert.match(md, /Secret files \(contents not exported\): \.npmrc/);
   assert.match(md, /Autoscaling 1-3 instances/);
   assert.match(md, /DATABASE_URL uses the external address of shop-db/);
-  assert.match(md, /\/var\/lib\/search: .* of 10240 MB/);
+  assert.match(md, /\/var\/lib\/search: 10240 MB/);
   assert.ok(!md.includes('legacy-api'), 'service outside the project must not appear');
   assert.match(compose, /image: postgres:16/);
   assert.match(compose, /image: valkey\/valkey:8\.1/);
